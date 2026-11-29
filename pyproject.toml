@@ -1,0 +1,22 @@
+[project]
+name = "loopinterp"
+version = "0.1.0"
+description = "Mechanistic interpretability of looped transformers on algorithmic tasks"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch",
+    "numpy",
+    "matplotlib",
+    "transformer-lens",
+]
+
+[dependency-groups]
+dev = [
+    "jupyter",
+    "pytest",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.0,<0.13.0"]
+build-backend = "uv_build"

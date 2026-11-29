@@ -1,3 +1,7 @@
-runs/
+.idea/
+__pycache__/
+*.pyc
 .venv/
+runs/
 *.pt
+.ipynb_checkpoints/
